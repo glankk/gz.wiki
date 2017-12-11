@@ -11,7 +11,7 @@ _stolen from [here](https://pastebin.com/0EhKQqaw)_
  
 # the name of the watch goes first, contained in double quotes.
 # after it comes the data type. valid data types are:
-# u8,   s8, x8  : one-byte value (signed format, unsigned format, hex format)
+# u8,  s8,  x8  : one-byte value (signed format, unsigned format, hex format)
 # u16, s16, x16 : two-byte value (ditto)
 # u32, s32, x32 : four-byte value (ditto)
 # f32           : four-byte value, 32-bit ieee 754 single-precision floating-point format
