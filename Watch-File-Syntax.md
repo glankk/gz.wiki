@@ -39,7 +39,7 @@ _stolen from [here](https://pastebin.com/0EhKQqaw)_
 "this is also a watch" u16 [0x80001234]
  
 # this expression no longer means "the address i want is 0x80001234", but instead means
-# "the address want is the value located at 0x80001234 in memory".
+# "the address i want is the value located at 0x80001234 in memory".
 # so whatever 32-bit value happens to be at 0x80001234 when this watch is imported,
 # that's going to be the address of the new watch.
 # this is useful for computing the address of dynamically loaded things, such as most actors.
