@@ -33,7 +33,7 @@ _stolen from [here](https://pastebin.com/0EhKQqaw)_
 # (and also 35 isn't even a valid address). that's where indirection comes in.
  
 # indirection is the act of replacing part of an expression with the value at the address given by that expression.
-# this is done by surrounding the sub-expression with [square brackets].
+# this is done by enclosing the sub-expression in [square brackets].
 # if we do this with the address in the first example we get:
  
 "this is also a watch" u16 [0x80001234]
